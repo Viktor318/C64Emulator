@@ -73,7 +73,7 @@ static const BYTE joystick_opposite_direction[] =
 /* Callback to machine specific joystick routines, needed for lightpen triggering */
 static joystick_machine_func_t joystick_machine_func = NULL;
 
-static alarm_t *joystick_alarm = NULL;
+static vice_alarm_t *joystick_alarm = NULL;
 
 static CLOCK joystick_delay;
 

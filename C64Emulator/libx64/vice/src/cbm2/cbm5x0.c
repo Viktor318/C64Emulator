@@ -181,7 +181,7 @@ int machine_cmdline_options_init(void)
 /* ------------------------------------------------------------------------- */
 /* for the C500 there is a powerline IRQ... */
 
-static alarm_t *c500_powerline_clk_alarm = NULL;
+static vice_alarm_t *c500_powerline_clk_alarm = NULL;
 static CLOCK c500_powerline_clk = 0;
 
 static void c500_powerline_clk_alarm_handler(CLOCK offset, void *data) {

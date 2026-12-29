@@ -44,7 +44,7 @@
 static int glue_logic_type = 0;
 static int old_vbank = 0;
 static int glue_alarm_active = 0;
-static alarm_t *glue_alarm = NULL;
+static vice_alarm_t *glue_alarm = NULL;
 
 /* ------------------------------------------------------------------------- */
 

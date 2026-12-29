@@ -100,7 +100,7 @@ int midi_enabled = 0;
 static int fd_in = -1;
 static int fd_out = -1;
 
-static alarm_t *midi_alarm = NULL;
+static vice_alarm_t *midi_alarm = NULL;
 static unsigned int midi_int_num;
 
 static int midi_ticks = 0; /* number of clock ticks per char */

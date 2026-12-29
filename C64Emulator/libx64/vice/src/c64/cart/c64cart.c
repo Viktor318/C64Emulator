@@ -137,8 +137,8 @@ static char *cartfile = NULL; /* file name */
 static int c64cart_type = CARTRIDGE_NONE; /* is == CARTRIDGE_CRT (0) if CRT file */
 static int crttype = CARTRIDGE_NONE; /* contains CRT ID if c64cart_type == 0 */
 
-static alarm_t *cartridge_nmi_alarm = NULL; /* cartridge nmi alarm context */
-static alarm_t *cartridge_freeze_alarm = NULL; /* cartridge freeze button alarm context */
+static vice_alarm_t *cartridge_nmi_alarm = NULL; /* cartridge nmi alarm context */
+static vice_alarm_t *cartridge_freeze_alarm = NULL; /* cartridge freeze button alarm context */
 static unsigned int cartridge_int_num; /* irq number for cart */
 
 CLOCK cart_nmi_alarm_time = CLOCK_MAX; /* cartridge NMI alarm time */

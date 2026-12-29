@@ -40,9 +40,9 @@
 /*#define DEBUG_TIMER*/
 
 
-static alarm_t *ted_t1_alarm = NULL;
-static alarm_t *ted_t2_alarm = NULL;
-static alarm_t *ted_t3_alarm = NULL;
+static vice_alarm_t *ted_t1_alarm = NULL;
+static vice_alarm_t *ted_t2_alarm = NULL;
+static vice_alarm_t *ted_t3_alarm = NULL;
 
 static unsigned int t1_start;
 static unsigned int t2_start;

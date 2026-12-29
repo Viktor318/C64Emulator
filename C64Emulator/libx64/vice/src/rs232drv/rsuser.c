@@ -49,7 +49,7 @@
 
 static int fd = -1;
 
-static alarm_t *rsuser_alarm = NULL;
+static vice_alarm_t *rsuser_alarm = NULL;
 
 static int dtr;
 static int rts;

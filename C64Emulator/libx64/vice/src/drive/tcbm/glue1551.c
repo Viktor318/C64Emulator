@@ -43,7 +43,7 @@
 #define GLUE1551_ALARM_TICKS_OFF  19950
 
 struct glue1551_s {
-    alarm_t *timer_alarm;
+    vice_alarm_t *timer_alarm;
     int irq_line;
     unsigned int int_num;
 };

@@ -77,7 +77,7 @@ static int latch_rev_keyarr[KBD_COLS];
 static int network_keyarr[KBD_ROWS];
 static int network_rev_keyarr[KBD_COLS];
 
-static alarm_t *keyboard_alarm;
+static vice_alarm_t *keyboard_alarm;
 
 static log_t keyboard_log = LOG_DEFAULT;
 
@@ -87,7 +87,7 @@ static CLOCK keyboard_delay;
 
 static int keyboard_clear = 0;
 
-static alarm_t *restore_alarm = NULL; /* restore key alarm context */
+static vice_alarm_t *restore_alarm = NULL; /* restore key alarm context */
 
 static void keyboard_latch_matrix(CLOCK offset)
 {

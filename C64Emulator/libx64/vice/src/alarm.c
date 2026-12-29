@@ -62,11 +62,11 @@ void alarm_context_destroy(alarm_context_t *context)
 
     /* Destroy all the alarms.  */
     {
-        alarm_t *ap;
+        vice_alarm_t *ap;
 
         ap = context->alarms;
         while (ap != NULL) {
-            alarm_t *ap_next = ap->next;
+            vice_alarm_t *ap_next = ap->next;
 
             alarm_destroy(ap);
             ap = ap_next;
@@ -99,7 +99,7 @@ void alarm_context_time_warp(alarm_context_t *context, CLOCK warp_amount,
 
 /* ------------------------------------------------------------------------ */
 
-static void alarm_init(alarm_t *alarm, alarm_context_t *context,
+static void alarm_init(vice_alarm_t *alarm, alarm_context_t *context,
                        const char *name, alarm_callback_t callback, void *data)
 {
     alarm->name = lib_stralloc(name);
@@ -121,19 +121,19 @@ static void alarm_init(alarm_t *alarm, alarm_context_t *context,
     alarm->prev = NULL;
 }
 
-alarm_t *alarm_new(alarm_context_t *context, const char *name,
+vice_alarm_t *alarm_new(alarm_context_t *context, const char *name,
                    alarm_callback_t callback, void *data)
 {
-    alarm_t *new_alarm;
+    vice_alarm_t *new_alarm;
 
-    new_alarm = lib_malloc(sizeof(alarm_t));
+    new_alarm = lib_malloc(sizeof(vice_alarm_t));
 
     alarm_init(new_alarm, context, name, callback, data);
 
     return new_alarm;
 }
 
-void alarm_destroy(alarm_t *alarm)
+void alarm_destroy(vice_alarm_t *alarm)
 {
     alarm_context_t *context;
 
@@ -157,7 +157,7 @@ void alarm_destroy(alarm_t *alarm)
     lib_free(alarm);
 }
 
-void alarm_unset(alarm_t *alarm)
+void alarm_unset(vice_alarm_t *alarm)
 {
     alarm_context_t *context;
     int idx;

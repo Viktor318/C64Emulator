@@ -80,7 +80,7 @@ typedef struct ciat_s {
     WORD          cnt;
     CLOCK         alarmclk;
     CLOCK         clk;
-    alarm_t       *alarm;
+    vice_alarm_t       *alarm;
 } ciat_t;
 
 /***************************************************************************/
@@ -471,7 +471,7 @@ extern WORD ciat_is_running(ciat_t *state, CLOCK cclk);
 #endif  /* defined INLINE_CIAT_FUNCS || defined _CIATIMER_C */
 
 extern void ciat_init(ciat_t *state, const char *name, CLOCK cclk,
-                      alarm_t *alarm);
+                      vice_alarm_t *alarm);
 extern void ciat_reset(ciat_t *state, CLOCK cclk);
 extern void ciat_prevent_clock_overflow(ciat_t *state, CLOCK sub);
 

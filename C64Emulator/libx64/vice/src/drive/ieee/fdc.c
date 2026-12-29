@@ -61,7 +61,7 @@ static log_t fdc_log = LOG_ERR;
 
 typedef struct fdc_t {
     int fdc_state;
-    alarm_t     *fdc_alarm;
+    vice_alarm_t     *fdc_alarm;
     CLOCK       alarm_clk;
     BYTE        *buffer;
     BYTE        *iprom;

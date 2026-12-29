@@ -51,7 +51,7 @@ extern alarm_context_t *maincpu_alarm_context;
 static int hsid_fd = -1;
 static CLOCK hsid_main_clk;
 static CLOCK hsid_alarm_clk;
-static alarm_t *hsid_alarm = 0;
+static vice_alarm_t *hsid_alarm = 0;
 
 static void hardsid_alarm_handler(CLOCK offset, void *data);
 

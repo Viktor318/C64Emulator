@@ -73,7 +73,7 @@ static CLOCK last_write_clk = (CLOCK)0;
 /* Motor stop is delayed.  */
 static CLOCK motor_stop_clk = (CLOCK)0;
 
-static alarm_t *datasette_alarm = NULL;
+static vice_alarm_t *datasette_alarm = NULL;
 
 static int datasette_alarm_pending = 0;
 

@@ -98,9 +98,9 @@ struct ata_drive_s {
     int busy; /* bits: spinup, seek, reset */
     int pos;
     int standby, standby_max;
-    alarm_t *spindle_alarm;
-    alarm_t *head_alarm;
-    alarm_t *standby_alarm;
+    vice_alarm_t *spindle_alarm;
+    vice_alarm_t *head_alarm;
+    vice_alarm_t *standby_alarm;
     log_t log;
     int sector_size;
     int atapi, lbamode, pmcommands, wbuffer, rbuffer, flush;

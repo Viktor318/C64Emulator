@@ -176,7 +176,7 @@ struct pc8477_s {
     int sector; /* sector register */
     int is8477; /* dp8473 or pc 8477 */
 
-    alarm_t *seek_alarm;
+    vice_alarm_t *seek_alarm;
     int byte_count;
     int fifop, fifop2, fifo_size, fifo_fill;
     BYTE fifo[16];

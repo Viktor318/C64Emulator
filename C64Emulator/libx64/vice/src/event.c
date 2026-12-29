@@ -75,7 +75,7 @@ static event_list_state_t *event_list = NULL;
 static event_image_list_t *event_image_list_base = NULL;
 static int image_number;
 
-static alarm_t *event_alarm = NULL;
+static vice_alarm_t *event_alarm = NULL;
 
 static log_t event_log = LOG_DEFAULT;
 

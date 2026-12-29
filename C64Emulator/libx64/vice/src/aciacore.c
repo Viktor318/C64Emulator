@@ -80,8 +80,8 @@ enum acia_tx_state {
 
 typedef struct acia_struct {
 
-    alarm_t *alarm_tx; /*!< handling of the transmit (TX) alarm */
-    alarm_t *alarm_rx; /*!< handling of the receive (RX) alarm */
+    vice_alarm_t *alarm_tx; /*!< handling of the transmit (TX) alarm */
+    vice_alarm_t *alarm_rx; /*!< handling of the receive (RX) alarm */
     unsigned int int_num;     /*!< the (internal) number for the ACIA interrupt as returned by interrupt_cpu_status_int_new(). */
 
     int ticks;  /*!< number of clock ticks per char */

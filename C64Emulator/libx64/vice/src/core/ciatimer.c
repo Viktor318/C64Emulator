@@ -155,7 +155,7 @@ void ciat_init_table(void)
 /*
  * Init the timer
  */
-void ciat_init(ciat_t *state, const char *name, CLOCK cclk, alarm_t *alarm)
+void ciat_init(ciat_t *state, const char *name, CLOCK cclk, vice_alarm_t *alarm)
 {
     CIAT_LOGIN(("%s init: cclk=%d",name,cclk));
 

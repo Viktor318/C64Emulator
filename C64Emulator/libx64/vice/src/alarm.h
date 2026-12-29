@@ -55,7 +55,7 @@ struct alarm_s {
     /* Link to the next and previous alarms in the list.  */
     struct alarm_s *next, *prev;
 };
-typedef struct alarm_s alarm_t;
+typedef struct alarm_s vice_alarm_t;
 
 struct pending_alarms_s {
     /* The alarm.  */
@@ -94,10 +94,10 @@ extern void alarm_context_init(alarm_context_t *context, const char *name);
 extern void alarm_context_destroy(alarm_context_t *context);
 extern void alarm_context_time_warp(alarm_context_t *context, CLOCK warp_amount,
                                     int warp_direction);
-extern alarm_t *alarm_new(alarm_context_t *context, const char *name,
+extern vice_alarm_t *alarm_new(alarm_context_t *context, const char *name,
                           alarm_callback_t callback, void *data);
-extern void alarm_destroy(alarm_t *alarm);
-extern void alarm_unset(alarm_t *alarm);
+extern void alarm_destroy(vice_alarm_t *alarm);
+extern void alarm_unset(vice_alarm_t *alarm);
 extern void alarm_log_too_many_alarms(void);
 
 /* ------------------------------------------------------------------------- */
@@ -135,7 +135,7 @@ inline static void alarm_context_dispatch(alarm_context_t *context,
 {
     CLOCK offset;
     unsigned int idx;
-    alarm_t *alarm;
+    vice_alarm_t *alarm;
 
     offset = (CLOCK)(cpu_clk - context->next_pending_alarm_clk);
 
@@ -145,7 +145,7 @@ inline static void alarm_context_dispatch(alarm_context_t *context,
     (alarm->callback)(offset, alarm->data);
 }
 
-inline static void alarm_set(alarm_t *alarm, CLOCK cpu_clk)
+inline static void alarm_set(vice_alarm_t *alarm, CLOCK cpu_clk)
 {
     alarm_context_t *context;
     int idx;
